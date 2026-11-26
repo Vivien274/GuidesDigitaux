@@ -98,16 +98,6 @@ export default function RessourcesGratuitesPage() {
           status: 'success',
           downloadUrl: fallbackDownload
         }));
-        // Auto trigger download
-        if (typeof window !== 'undefined') {
-          const a = document.createElement('a');
-          a.href = fallbackDownload;
-          a.download = fallbackDownload.split('/').pop() || 'ressource.pdf';
-          a.target = '_blank';
-          document.body.appendChild(a);
-          a.click();
-          document.body.removeChild(a);
-        }
       } else {
         setState(prev => ({
           ...prev,
@@ -208,24 +198,17 @@ export default function RessourcesGratuitesPage() {
                 </p>
 
                 {noelPromptState.status === 'success' ? (
-                  <div className="p-5 bg-emerald-50 border-2 border-emerald-300 rounded-2xl text-left space-y-3">
+                  <div className="p-5 bg-emerald-50 border-2 border-emerald-300 rounded-2xl text-left space-y-2">
                     <div className="flex items-center gap-2 text-emerald-900 font-black text-sm">
                       <CheckCircle2 className="w-5 h-5 text-emerald-600" />
-                      <span>C’est dans la boîte ! Ton guide PDF est prêt.</span>
+                      <span>C’est envoyé dans ta boîte mail ! 📩</span>
                     </div>
-                    <p className="text-xs text-emerald-950">
-                      Le téléchargement a démarré automatiquement. Si rien ne s’affiche, clique sur le bouton ci-dessous :
+                    <p className="text-xs text-emerald-950 leading-relaxed">
+                      Ouvre l’e-mail que nous venons de t’envoyer pour télécharger ton <strong>Guide &amp; Prompt Fiches Produits Noël (PDF)</strong>.
                     </p>
-                    <a
-                      href={noelPromptState.downloadUrl}
-                      download="guide-prompt-fiches-produits-noel.pdf"
-                      target="_blank"
-                      rel="noreferrer"
-                      className="inline-flex items-center gap-2 px-5 py-2.5 bg-[#18757d] hover:bg-[#12595f] text-white font-extrabold text-xs rounded-xl shadow-xs uppercase tracking-wider transition-colors"
-                    >
-                      <Download className="w-4 h-4" />
-                      Télécharger le Guide PDF (Gratuit)
-                    </a>
+                    <p className="text-[11px] text-emerald-800">
+                      Astuce : si tu ne le vois pas d’ici 2 minutes, jette un œil dans l’onglet <strong>Promotions</strong> ou tes <strong>Indésirables</strong> et déplace-le en boîte principale.
+                    </p>
                   </div>
                 ) : (
                   <form
@@ -340,24 +323,17 @@ export default function RessourcesGratuitesPage() {
                 </p>
 
                 {retractationState.status === 'success' ? (
-                  <div className="p-5 bg-emerald-50 border-2 border-emerald-300 rounded-2xl text-left space-y-3">
+                  <div className="p-5 bg-emerald-50 border-2 border-emerald-300 rounded-2xl text-left space-y-2">
                     <div className="flex items-center gap-2 text-emerald-900 font-black text-sm">
                       <CheckCircle2 className="w-5 h-5 text-emerald-600" />
-                      <span>C’est tout bon ! Ton guide PDF est prêt.</span>
+                      <span>C’est envoyé dans ta boîte mail ! 📩</span>
                     </div>
-                    <p className="text-xs text-emerald-950">
-                      Le téléchargement a démarré automatiquement. Si rien ne s’affiche, clique sur le bouton ci-dessous :
+                    <p className="text-xs text-emerald-950 leading-relaxed">
+                      Ouvre l’e-mail que nous venons de t’envoyer pour télécharger ton <strong>Tuto Bouton de Rétractation (PDF)</strong>.
                     </p>
-                    <a
-                      href={retractationState.downloadUrl}
-                      download="tuto-bouton-retractation.pdf"
-                      target="_blank"
-                      rel="noreferrer"
-                      className="inline-flex items-center gap-2 px-5 py-2.5 bg-[#18757d] hover:bg-[#12595f] text-white font-extrabold text-xs rounded-xl shadow-xs uppercase tracking-wider transition-colors"
-                    >
-                      <Download className="w-4 h-4" />
-                      Télécharger le Tuto PDF
-                    </a>
+                    <p className="text-[11px] text-emerald-800">
+                      Astuce : si tu ne le vois pas d’ici 2 minutes, vérifie l’onglet <strong>Promotions</strong> ou tes <strong>Indésirables</strong> et déplace-le en boîte principale.
+                    </p>
                   </div>
                 ) : (
                   <form
@@ -458,24 +434,17 @@ export default function RessourcesGratuitesPage() {
                 </p>
 
                 {rentreeState.status === 'success' ? (
-                  <div className="p-5 bg-emerald-50 border-2 border-emerald-300 rounded-2xl text-left space-y-3">
+                  <div className="p-5 bg-emerald-50 border-2 border-emerald-300 rounded-2xl text-left space-y-2">
                     <div className="flex items-center gap-2 text-emerald-900 font-black text-sm">
                       <CheckCircle2 className="w-5 h-5 text-emerald-600" />
-                      <span>C’est parfait ! Ton plan d'action PDF est prêt.</span>
+                      <span>C’est envoyé dans ta boîte mail ! 📩</span>
                     </div>
-                    <p className="text-xs text-emerald-950">
-                      Le téléchargement a démarré. Si rien ne se passe, clique ci-dessous :
+                    <p className="text-xs text-emerald-950 leading-relaxed">
+                      Ouvre l’e-mail que nous venons de t’envoyer pour télécharger ton <strong>Plan d’action (PDF)</strong>.
                     </p>
-                    <a
-                      href={rentreeState.downloadUrl}
-                      download="plan-action-rentree.pdf"
-                      target="_blank"
-                      rel="noreferrer"
-                      className="inline-flex items-center gap-2 px-5 py-2.5 bg-[#18757d] hover:bg-[#12595f] text-white font-extrabold text-xs rounded-xl shadow-xs uppercase tracking-wider transition-colors"
-                    >
-                      <Download className="w-4 h-4" />
-                      Télécharger le Plan d'Action PDF
-                    </a>
+                    <p className="text-[11px] text-emerald-800">
+                      Astuce : si tu ne le vois pas d’ici 2 minutes, vérifie l’onglet <strong>Promotions</strong> ou tes <strong>Indésirables</strong> et déplace-le en boîte principale.
+                    </p>
                   </div>
                 ) : (
                   <form
