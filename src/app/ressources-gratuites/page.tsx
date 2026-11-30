@@ -412,20 +412,20 @@ export default function RessourcesGratuitesPage() {
               {/* Text & Form */}
               <div className="lg:col-span-7 space-y-5 order-2 lg:order-1">
                 <h2 className="text-2xl sm:text-3xl font-black text-[#332420] leading-tight">
-                  🎁 Ton plan d'action gratuit pour préparer ta rentrée
+                  🎁 Ton plan d'action gratuit pour préparer ta rentrée de janvier
                 </h2>
 
                 <p className="text-sm sm:text-base font-bold text-[#332420] leading-relaxed">
-                  L'été ou les périodes calmes pour ton activité ? C’est une chance unique.
+                  Prépare ta reprise dès maintenant pour démarrer janvier avec une longueur d’avance.
                 </p>
 
                 <p className="text-xs sm:text-sm text-[#5e4d46] leading-relaxed">
-                  Pendant que tes concurrents coupent tout, profite du calme pour poser sereinement les bases de ta présence en ligne, sans stress et sans jargon.
+                  Pensé pour les indépendants et auto-entrepreneurs : pendant que d’autres remettent leurs projets à plus tard, pose sereinement les bases de ta présence en ligne, sans stress et sans jargon.
                 </p>
 
                 <div className="bg-[#faf8f5] border-l-4 border-[#18757d] p-4 rounded-r-xl space-y-1">
                   <p className="text-xs sm:text-sm font-bold text-[#332420]">
-                    <strong>Le risque si tu ne fais rien :</strong> Arriver en septembre sous l’eau, sans visibilité, et passer à côté des clients qui cherchent tes créations ou ton savoir-faire sur Google.
+                    <strong>Le risque si tu ne fais rien :</strong> Repartir en janvier sous l’eau, sans visibilité, et passer à côté des clients qui cherchent tes services, tes accompagnements ou tes créations sur Google dès le début d’année.
                   </p>
                 </div>
 
