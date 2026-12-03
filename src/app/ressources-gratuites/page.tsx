@@ -397,7 +397,7 @@ export default function RessourcesGratuitesPage() {
           </section>
 
           {/* RESOURCE 2: PLAN D'ACTION RENTRÉE */}
-          <section className="bg-white rounded-3xl p-6 sm:p-10 border-2 border-amber-300 shadow-lg hover:shadow-xl transition-all relative overflow-hidden">
+          <section id="plan-rentree" className="scroll-mt-24 bg-white rounded-3xl p-6 sm:p-10 border-2 border-amber-300 shadow-lg hover:shadow-xl transition-all relative overflow-hidden">
             <div className="flex flex-wrap items-center gap-2 mb-6">
               <span className="px-3.5 py-1 rounded-full bg-[#18757d] text-white text-xs font-black uppercase tracking-wider shadow-2xs">
                 Organisation • Stratégie
