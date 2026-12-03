@@ -1,6 +1,6 @@
 'use client';
 
-import React, { useState } from 'react';
+import React, { useEffect, useState } from 'react';
 import Image from 'next/image';
 import Link from 'next/link';
 import Header from '@/components/Header';
@@ -47,6 +47,15 @@ export default function RessourcesGratuitesPage() {
     status: 'idle',
     downloadUrl: '/freebies/plan-action-rentree.pdf'
   });
+
+  useEffect(() => {
+    const hash = window.location.hash.replace('#', '');
+    if (!hash) return;
+    const timer = setTimeout(() => {
+      document.getElementById(hash)?.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    }, 150);
+    return () => clearTimeout(timer);
+  }, []);
 
   // State for Resource 3: Guide Prompt Fiches Produits Noël
   const [noelPromptState, setNoelPromptState] = useState<FreebieState>({
